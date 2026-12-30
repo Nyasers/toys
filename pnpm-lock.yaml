@@ -49,6 +49,56 @@ importers:
         specifier: ^8.3.0
         version: 8.3.6(@types/node@24.19.2)(terser@5.51.2)
 
+  packages/bezier-sphere:
+    dependencies:
+      '@toys/ui':
+        specifier: workspace:*
+        version: link:../ui
+      react:
+        specifier: ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@types/html-minifier-terser':
+        specifier: ^7.0.2
+        version: 7.0.2
+      html-minifier-terser:
+        specifier: ^7.2.0
+        version: 7.2.0
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vite:
+        specifier: ^8.3.0
+        version: 8.3.6(@types/node@24.19.2)(terser@5.51.2)
+
+  packages/cube-rotation:
+    dependencies:
+      '@toys/ui':
+        specifier: workspace:*
+        version: link:../ui
+      react:
+        specifier: ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@types/html-minifier-terser':
+        specifier: ^7.0.2
+        version: 7.0.2
+      html-minifier-terser:
+        specifier: ^7.2.0
+        version: 7.2.0
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vite:
+        specifier: ^8.3.0
+        version: 8.3.6(@types/node@24.19.2)(terser@5.51.2)
+
   packages/four-leaf-pinwheel:
     dependencies:
       '@toys/ui':
@@ -86,6 +136,31 @@ importers:
         specifier: ^19.0.0
         version: 19.3.1(react@19.3.1)
     devDependencies:
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vite:
+        specifier: ^8.3.0
+        version: 8.3.6(@types/node@24.19.2)(terser@5.51.2)
+
+  packages/pinwheel-shading:
+    dependencies:
+      '@toys/ui':
+        specifier: workspace:*
+        version: link:../ui
+      react:
+        specifier: ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@types/html-minifier-terser':
+        specifier: ^7.0.2
+        version: 7.0.2
+      html-minifier-terser:
+        specifier: ^7.2.0
+        version: 7.2.0
       typescript:
         specifier: ^7.0.2
         version: 7.0.2

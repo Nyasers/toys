@@ -9,6 +9,9 @@
 | [/anti-aliasing-clock/](https://nyasers.github.io/toys/anti-aliasing-clock/) | [AAClock](packages/anti-aliasing-clock/) | 反走样：同一套几何、两条采样路径、一个能看设备像素的放大镜 |
 | [/four-leaf-pinwheel/](https://nyasers.github.io/toys/four-leaf-pinwheel/) | [四叶风车](packages/four-leaf-pinwheel/) | 图形学流水线：参数化 → 变换 → 时间 → 投影消隐 |
 | [/pixelate/](https://nyasers.github.io/toys/pixelate/) | [像素画工坊](packages/pixelate/) | 采样与重建：面积平均下采样、中位切分调色板、Floyd–Steinberg 与 Bayer 抖动 |
+| [/pinwheel-shading/](https://nyasers.github.io/toys/pinwheel-shading/) | [风车着色](packages/pinwheel-shading/) | 光照模型：Flat / Gouraud / Phong 三种着色放进同一个软件光栅器并排算 |
+| [/cube-rotation/](https://nyasers.github.io/toys/cube-rotation/) | [立方体旋转](packages/cube-rotation/) | 三维管线：模型视图投影矩阵、投影除法、背面剔除 / 画家算法 / Z-buffer |
+| [/bezier-sphere/](https://nyasers.github.io/toys/bezier-sphere/) | [Bezier 球体](packages/bezier-sphere/) | 曲面建模：双三次 Bezier 曲面片拼球，de Casteljau 求值，与 UV 球、细分球对照 |
 
 根上是目录页，只负责链到这些子路径。
 
@@ -17,10 +20,13 @@
 ```
 packages/
   home/                    目录页（部署在站点根）
-  ui/                      三页共用：主题、色板、选择器、PWA
+  ui/                      各页共用：主题、色板、选择器、PWA
   anti-aliasing-clock/     反走样时钟
   four-leaf-pinwheel/      四叶风车
   pixelate/                像素画工坊
+  pinwheel-shading/        风车着色
+  cube-rotation/           立方体旋转
+  bezier-sphere/           Bezier 球体
 scripts/assemble-site.mjs  组装 _site，生成 manifest 与 service worker
 vendor/openhanako/         主题 CSS 与主题名（submodule，pin 在 v0.450.0）
 ```
@@ -42,7 +48,7 @@ Canvas 与 WebGL 读不到 CSS 变量，所以两处各在读主题时取一次�
 ```bash
 git submodule update --init --depth 1   # 主题资源
 pnpm install
-pnpm dev                                # 三个页面并行起开发服务器（5180 / 5181 / 5182）
+pnpm dev                                # 六个页面并行起开发服务器（5180–5186）
 ```
 
 构建：
@@ -80,7 +86,7 @@ pnpm --filter four-leaf-pinwheel dev
 - `sw.js`：预缓存全部产物（页面、manifest、图标），**缓存版本取自产物内容的指纹**，任何一页改了版本号就变，旧缓存随新 worker 激活清掉
 - `icon.svg`：图标
 
-三个页面各自注册同一个 `sw.js`（scope 是站点根），所以装一次，离线时三个页面都能开。开发环境不注册，避免缓存挡住热更新。
+每个页面各自注册同一个 `sw.js`（scope 是站点根），所以装一次，离线时六个页面都能开。开发环境不注册，避免缓存挡住热更新。
 
 ## 许可
 

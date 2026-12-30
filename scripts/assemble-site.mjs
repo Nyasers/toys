@@ -22,6 +22,9 @@ const TOYS = [
   { dir: 'anti-aliasing-clock', path: 'anti-aliasing-clock' },
   { dir: 'four-leaf-pinwheel', path: 'four-leaf-pinwheel' },
   { dir: 'pixelate', path: 'pixelate' },
+  { dir: 'pinwheel-shading', path: 'pinwheel-shading' },
+  { dir: 'cube-rotation', path: 'cube-rotation' },
+  { dir: 'bezier-sphere', path: 'bezier-sphere' },
 ];
 
 /* ── 搬运 ───────────────────────────────────────────────── */

@@ -51,6 +51,27 @@ const TOYS: readonly Toy[] = [
     desc: '把照片变成像素画：面积平均下采样、中位切分调色板、Floyd–Steinberg 与 Bayer 抖动。',
     tags: 'CANVAS 2D · 下采样 · 颜色量化 · 抖动',
   },
+  {
+    id: 'pinwheel-shading',
+    no: '04',
+    name: '风车着色',
+    desc: '同一架风车用 Flat / Gouraud / Phong 三种着色并排算三遍：法线在哪一步算，光照在哪一步算。',
+    tags: 'CANVAS 2D · 软件光栅器 · 光照模型',
+  },
+  {
+    id: 'cube-rotation',
+    no: '05',
+    name: '立方体旋转',
+    desc: '手写三维管线：模型、视图、投影矩阵，透视与正交，背面剔除、画家算法与 Z-buffer 对照。',
+    tags: 'CANVAS 2D · 齐次坐标 · 消隐',
+  },
+  {
+    id: 'bezier-sphere',
+    no: '06',
+    name: 'Bezier 球体',
+    desc: '6 片双三次 Bezier 曲面片拼成球，de Casteljau 求值，和 UV 球、二十面体细分球对照。',
+    tags: 'CANVAS 2D · Bezier 曲面 · de Casteljau',
+  },
 ];
 
 function Home() {
