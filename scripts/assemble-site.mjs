@@ -21,6 +21,7 @@ const out = join(root, '_site');
 const TOYS = [
   { dir: 'anti-aliasing-clock', path: 'anti-aliasing-clock' },
   { dir: 'four-leaf-pinwheel', path: 'four-leaf-pinwheel' },
+  { dir: 'pixelate', path: 'pixelate' },
 ];
 
 /* ── 搬运 ───────────────────────────────────────────────── */

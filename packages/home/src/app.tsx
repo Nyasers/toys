@@ -44,6 +44,13 @@ const TOYS: readonly Toy[] = [
     desc: '极坐标参数化、变换栈复制、时间驱动旋转，再挤出厚度做透视投影。',
     tags: 'CANVAS 2D · 参数曲线 · 画家算法',
   },
+  {
+    id: 'pixelate',
+    no: '03',
+    name: '像素画工坊',
+    desc: '把照片变成像素画：面积平均下采样、中位切分调色板、Floyd–Steinberg 与 Bayer 抖动。',
+    tags: 'CANVAS 2D · 下采样 · 颜色量化 · 抖动',
+  },
 ];
 
 function Home() {

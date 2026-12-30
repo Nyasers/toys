@@ -8,6 +8,7 @@
 |---|---|---|
 | [/anti-aliasing-clock/](https://nyasers.github.io/toys/anti-aliasing-clock/) | [AAClock](packages/anti-aliasing-clock/) | 反走样：同一套几何、两条采样路径、一个能看设备像素的放大镜 |
 | [/four-leaf-pinwheel/](https://nyasers.github.io/toys/four-leaf-pinwheel/) | [四叶风车](packages/four-leaf-pinwheel/) | 图形学流水线：参数化 → 变换 → 时间 → 投影消隐 |
+| [/pixelate/](https://nyasers.github.io/toys/pixelate/) | [像素画工坊](packages/pixelate/) | 采样与重建：面积平均下采样、中位切分调色板、Floyd–Steinberg 与 Bayer 抖动 |
 
 根上是目录页，只负责链到这些子路径。
 
@@ -19,6 +20,7 @@ packages/
   ui/                      三页共用：主题、色板、选择器、PWA
   anti-aliasing-clock/     反走样时钟
   four-leaf-pinwheel/      四叶风车
+  pixelate/                像素画工坊
 scripts/assemble-site.mjs  组装 _site，生成 manifest 与 service worker
 vendor/openhanako/         主题 CSS 与主题名（submodule，pin 在 v0.450.0）
 ```
